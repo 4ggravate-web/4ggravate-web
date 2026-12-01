@@ -7,10 +7,8 @@
 <img src="https://komarev.com/ghpvc/?username=4ggravate-web&color=743037&label=performances"/>
 
   [atabook](https://veiledscholar.atabook.org)
-  
-  i follow people im curious about or possibly have the same niche as me ok…? also my slop acc for whatever im fixated on
 
-  ooo danceracha i love you ooughghf
+  weirdos ↓↓
 
 [florens](https://github.com/domedcourt) [navi](https://github.com/Navistel) [jayus](https://github.com/jagayjayus) [ajax](https://github.com/fou11egacy) [tarta](https://github.com/D3ADPLATE) [mae](https://github.com/VividOldTale) [raine](https://github.com/calicozzy) [eternity](https://github.com/eternaliity) [haru](https://github.com/WanderersWife) [travis](https://github.com/battery-enthusiast) [brenden](https://github.com/hackettsquarry)
 
