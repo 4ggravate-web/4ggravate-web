@@ -10,6 +10,6 @@
 
   weirdos ↓↓
 
-[florens](https://github.com/domedcourt) [navi](https://github.com/Navistel) [jayus](https://github.com/jagayjayus) [ajax](https://github.com/fou11egacy) [tarta](https://github.com/D3ADPLATE) [mae](https://github.com/VividOldTale) [raine](https://github.com/calicozzy) [eternity](https://github.com/eternaliity) [haru](https://github.com/WanderersWife) [travis](https://github.com/battery-enthusiast) [brenden](https://github.com/hackettsquarry)
+[me](https://github.com/veiledscholar) x [florens](https://github.com/domedcourt) real, [navi](https://github.com/Navistel) [jayus](https://github.com/jagayjayus) [ajax](https://github.com/fou11egacy) [tarta](https://github.com/D3ADPLATE) [mae](https://github.com/VividOldTale) [raine](https://github.com/calicozzy) [eternity](https://github.com/eternaliity) [haru](https://github.com/WanderersWife) [travis](https://github.com/battery-enthusiast) [brenden](https://github.com/hackettsquarry)
 
   [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31oxbcwo3zvnaryjlq6e3vuvus54&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color_cover=false&mode=dark)](https://github.com/kittinan/spotify-github-profile)
